@@ -1,4 +1,3 @@
-# Day 2: Learning Variables and User Input
 
 print("=== Welcome to Your Day 2 Python Program ===\n")
 
