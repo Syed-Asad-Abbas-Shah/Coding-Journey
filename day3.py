@@ -7,6 +7,6 @@ current_year = 2026
 age = current_year - birth_year
 
 print("\n-------------------------------------------")
-print(f"Calculated Successfully!")
+print(f"Estimated Successfully!")
 print(f"Your age in the year {current_year} is: {age} years old.")
 print("-------------------------------------------")
