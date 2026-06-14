@@ -1,10 +1,14 @@
 # 📈 My Coding Journey
 
+<p align="center">
+  <img src="assets/header.svg" alt="My Coding Journey Header Banner" width="100%" />
+</p>
+
 Welcome to my active development journal! This repository tracks my daily progress as a **Computer Engineering Technology** student learning programming systems, software automation, and firmware development.
 
 ---
 
-## ⚡ active Progress Dashboard
+## ⚡ Active Progress Dashboard
 
 <table align="center" width="100%">
   <thead>
@@ -87,5 +91,5 @@ python day3.py
 ---
 
 <p align="center">
-  <sub>Generated with precision. Engineered with <b>Google Antigravity</b>.</sub>
+  <sub>Generated with precision. Engineered with <b>Google Antigravity 2.0</b>.</sub>
 </p>
