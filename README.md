@@ -62,10 +62,10 @@ Below is the structured record of my daily learning modules, files, and core con
 
 | Day | Language | Topic | Core Concepts Covered | Files |
 |:---:|:---:|---|---|---|
-| **01** | C++ | Setup &amp; Output | GCC compilation flags, standard namespaces, console output (`std::cout`) | [`day1.cpp`](file:///home/syedas/Documents/Coding-Journey/C%2B%2B/day1.cpp) |
-| **01** | Python | Basics | Interpreter setup, basic data types, print operations | [`day1.py`](file:///home/syedas/Documents/Coding-Journey/day1.py) |
-| **02** | Python | Control Flow | Conditionals, comparison operators, input parsing | [`day2.py`](file:///home/syedas/Documents/Coding-Journey/day2.py) |
-| **03** | Python | Algorithms | Loop mechanics, basic mathematics automation | [`day3.py`](file:///home/syedas/Documents/Coding-Journey/day3.py) |
+| **01** | C++ | Setup &amp; Output | GCC compilation flags, standard namespaces, console output (`std::cout`) | [`day1.cpp`](C++/day1.cpp) |
+| **01** | Python | Basics | Interpreter setup, basic data types, print operations | [`day1.py`](day1.py) |
+| **02** | Python | Control Flow | Conditionals, comparison operators, input parsing | [`day2.py`](day2.py) |
+| **03** | Python | Algorithms | Loop mechanics, basic mathematics automation | [`day3.py`](day3.py) |
 
 ---
 
